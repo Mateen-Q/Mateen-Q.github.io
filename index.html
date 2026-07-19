@@ -1,0 +1,361 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mateen Qureshi | Electronics & Communication Engineer</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="glass-nav" id="navbar">
+        <div class="nav-container">
+            <a href="#home" class="logo">Mateen Qureshi</a>
+            <div class="nav-links">
+                <a href="#home" class="nav-link active">Home</a>
+                <a href="#about" class="nav-link">About</a>
+                <a href="#projects" class="nav-link">Projects</a>
+                <a href="#skills" class="nav-link">Skills</a>
+                <a href="#achievements" class="nav-link">Achievements</a>
+                <a href="#interests" class="nav-link">Interests</a>
+                <a href="#contact" class="nav-link">Contact</a>
+            </div>
+            <div class="nav-actions">
+                <a href="https://github.com/Mateen-Q" target="_blank" class="icon-link">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path></svg>
+                </a>
+                <!-- Update the href below with your actual LinkedIn URL later -->
+                <a href="https://www.linkedin.com/in/mateen-q/" target="_blank" class="icon-link">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path><rect x="2" y="9" width="4" height="12"></rect><circle cx="4" cy="4" r="2"></circle></svg>
+                </a>
+            </div>
+            <button class="mobile-menu-btn" aria-label="Toggle menu">
+                <span></span><span></span><span></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header id="home" class="hero section">
+        <div class="hero-blobs">
+            <div class="blob blob-1"></div>
+            <div class="blob blob-2"></div>
+        </div>
+        <div class="container hero-content fade-in">
+            <h1 class="hero-title"><span id="typewriter"></span><span class="cursor">|</span></h1>
+            <h2 class="hero-subtitle">Electronics & Communication Engineering Student</h2>
+            <p class="hero-tagline">VLSI Design • Embedded Systems • Software Developer</p>
+            <div class="hero-buttons">
+                <a href="#projects" class="btn btn-primary">View My Projects</a>
+                <a href="#contact" class="btn btn-outline">Contact Me</a>
+            </div>
+        </div>
+    </header>
+
+    <!-- About Section -->
+    <section id="about" class="about section">
+        <div class="container fade-in">
+            <h2 class="section-title">About Me</h2>
+            <div class="glass-card about-card">
+                I'm a quiet observer by nature. Every so often, I step back, audit my life, and ask myself a simple question: <em>what can I fix so tomorrow is a little easier—for myself, and maybe for someone else too?</em> That habit has become the source of most of my projects. I collect problems, obsess over them, and build solutions—not because they're revolutionary, but because somewhere, someone might be facing the exact same struggle. If something I create saves even one person an hour of frustration, every late night spent building it was worth it.
+                <br><br>
+                I'm driven by an almost unreasonable curiosity. "It works" has never been an answer that satisfies me. If a computer runs on a CPU, I want to know how the CPU works. If it's logic gates, I want to understand the transistors beneath them. If it's transistors, I want to understand the physics that make them switch. I keep following the chain until I reach the lowest level I can. That curiosity is what led me into VLSI design and sparked a long-term goal: to build my own CPU—not just to create one, but to truly understand the machine that made me fall in love with computing in the first place.
+                <br><br>
+                I also believe there's no such thing as <em>difficult</em>—only <em>unfamiliar</em>. Because of that, I rarely look for shortcuts. I'd rather spend seventeen hours understanding a single bug than five minutes copying a fix. For me, the satisfaction has never come from getting the answer; it comes from understanding <strong>why</strong> it's the answer.
+    
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="projects section">
+        <div class="container fade-in">
+            <h2 class="section-title">Latest Creations</h2>
+            <div class="project-grid">
+                
+                <!-- Project: Veritas -->
+                <div class="glass-card project-card featured">
+                    <div class="project-image-placeholder"><div class="overlay">Veritas IDE</div></div>
+                    <div class="project-content">
+                        <h3>Veritas</h3>
+                        <p>A lightweight cross-platform Verilog IDE built in Java featuring custom syntax highlighting, integrated compilation, simulation workflow, and waveform visualization to simplify RTL development.</p>
+                        <div class="tech-stack">
+                            <span>Java</span><span>JavaFX</span><span>RichTextFX</span><span>Maven</span><span>CSS</span>
+                        </div>
+                        <a href="https://github.com/Mateen-Q/Veritas" target="_blank" class="btn btn-outline btn-sm">View on GitHub</a>
+                    </div>
+                </div>
+
+                <!-- Project: ALU-X -->
+                <div class="glass-card project-card">
+                    <div class="project-image-placeholder"><div class="overlay">ALU-X</div></div>
+                    <div class="project-content">
+                        <h3>ALU-X</h3>
+                        <p>A modular Verilog ALU implementing arithmetic and logical operations using hierarchical RTL design with automated verification across 2048 simulation test vectors.</p>
+                        <div class="tech-stack"><span>Verilog HDL</span><span>RTL Design</span><span>Testbenches</span></div>
+                        <a href="https://github.com/Mateen-Q/ALU-X" target="_blank" class="btn btn-outline btn-sm">View on GitHub</a>
+                    </div>
+                </div>
+
+                <!-- Project: Level0 -->
+                <div class="glass-card project-card">
+                    <div class="project-image-placeholder"><div class="overlay">Level0</div></div>
+                    <div class="project-content">
+                        <h3>Level0</h3>
+                        <p>A Gamified productivity Android application unlike the tedious to-do applications built using Jetpack Compose implementing MVVM architecture, custom Canvas visualizations, Room Database, Kotlin Coroutines, and reactive state management.</p>
+                        <div class="tech-stack"><span>Kotlin</span><span>Jetpack Compose</span><span>Room</span><span>MVVM</span></div>
+                        <a href="https://github.com/Mateen-Q/Level0_DoItAll" target="_blank" class="btn btn-outline btn-sm">View on GitHub</a>
+                    </div>
+                </div>
+
+                <!-- Project: RFID -->
+                <div class="glass-card project-card">
+                    <div class="project-image-placeholder"><div class="overlay">RFID System</div></div>
+                    <div class="project-content">
+                        <h3>RFID Campus Management System</h3>
+                        <p>Developed an ESP32-powered campus management system integrating attendance, library management, and cafeteria billing through, Python, SQLite, and a desktop GUI.</p>
+                        <div class="tech-stack">
+                            <span>Python</span><span>ESP32</span><span>Bluetooth</span><span>SQLite</span><span>Tkinter</span>
+                        </div>
+                        <a href="https://github.com/Mateen-Q/RFID-Campus-Management-System" target="_blank" class="btn btn-outline btn-sm">View on GitHub</a>
+                    </div>
+                </div>
+
+                <!-- Project: Smart Helmet -->
+                <div class="glass-card project-card">
+                    <div class="project-image-placeholder"><div class="overlay">Smart Helmet</div></div>
+                    <div class="project-content">
+                        <h3>Smart Safety Helmet</h3>
+                        <p>Designed an embedded rider safety system featuring accident detection, GPS-based SOS alerts, Bluetooth communication, and obstacle detection using multiple sensors.</p>
+                        <div class="tech-stack">
+                            <span>ESP32</span><span>Bluetooth</span><span>MPU6050</span><span>GPS</span><span>C++</span>
+                        </div>
+                        <a href="https://github.com/Mateen-Q/Smart-Safety-Helmet" target="_blank" class="btn btn-outline btn-sm">View on GitHub</a>
+                    </div>
+                </div>
+
+                <!-- Project: Morse Code -->
+                <div class="glass-card project-card">
+                    <div class="project-image-placeholder"><div class="overlay">Morse Machine</div></div>
+                    <div class="project-content">
+                        <h3>Morse Code Encoder Decoder</h3>
+                        <p>Designed an Arduino-based Morse encoder-decoder supporting configurable timing, LCD decoding, adaptive transmission modes, and SOS communication.</p>
+                        <div class="tech-stack"><span>Arduino</span><span>Embedded C</span><span>LCD</span></div>
+                        <a href="https://github.com/Mateen-Q/MorseCodeMachine" target="_blank" class="btn btn-outline btn-sm">View on GitHub</a>
+                    </div>
+                </div>
+
+                
+
+                <!-- Project: Workspace Automation -->
+                <div class="glass-card project-card">
+                    <div class="project-image-placeholder"><div class="overlay">Workspace Auto</div></div>
+                    <div class="project-content">
+                        <h3>Workspace Automation</h3>
+                        <p>An AutoHotkey automation tool that automatically creates virtual desktops, launches multiple Chrome profiles, arranges windows, and recreates an entire creative workspace in seconds streamlining your entire workflow if you're someone that works across multiple sites at once and need quick switching</p>
+                        <div class="tech-stack"><span>AutoHotkey</span><span>Scripting</span><span>Windows API</span></div>
+                        <a href="https://github.com/Mateen-Q/Workspace-Automation" target="_blank" class="btn btn-outline btn-sm">View on GitHub</a>
+                    </div>
+                </div>
+
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="skills section">
+        <div class="container fade-in">
+            <h2 class="section-title">Technical Skills</h2>
+            <div class="skills-grid">
+
+                <!-- Card 1 -->
+                <div class="glass-card skill-card">
+                    <h3>Programming</h3>
+                    <div class="skill-tags">
+                        <span>C++</span><span>Java</span><span>Python(Basic)</span><span>SQL</span><span>Bash</span>
+                    </div>
+                </div>
+
+                <!-- Card 2 -->
+                <div class="glass-card skill-card">
+                    <h3>VLSI & Digital Logic</h3>
+                    <div class="skill-tags">
+                        <span>Verilog HDL</span><span>RTL Design and Verification</span><span>FSM Design</span><span>Testbenches</span><span>Digital Logic Design</span><span>CMOS Technology</span><span>Semiconductor Fundamentals</span>
+                    </div>
+                </div>
+
+                <!-- Card 3 -->
+                <div class="glass-card skill-card">
+                    <h3>Embedded Systems</h3>
+                    <div class="skill-tags">
+                        <span>ESP32</span><span>Arduino</span><span>Embedded C</span><span>Bluetooth Integration</span><span>Sensors Interfacing</span><span>Computer Architecture</span>
+                    </div>
+                </div>
+
+                <!-- Card 4 -->
+                <div class="glass-card skill-card">
+                    <h3>App & UI Development</h3>
+                    <div class="skill-tags">
+                        <span>Jetpack Compose</span><span>JavaFX</span><span>Tkinter</span><span>Room Database</span><span>SQLite</span><span>Coroutines</span>
+                    </div>
+                </div>
+
+                <!-- Card 5 -->
+                <div class="glass-card skill-card">
+                    <h3>EDA, Circuit Design & Analog</h3>
+                    <div class="skill-tags">
+                        <span>Altium Designer</span><span>LTSpice</span><span>Waveform Analysis</span><span>Schematic Design</span>
+                    </div>
+                </div>
+
+                <!-- Card 6 -->
+                <div class="glass-card skill-card">
+                    <h3>Workflow & Dev Tools</h3>
+                    <div class="skill-tags">
+                        <span>Git & GitHub</span><span>Linux</span><span>Android Studio</span><span>IntelliJ IDEA</span><span>Maven</span><span>AutoHotkey</span><span>Docker</span>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Achievements Section -->
+    <section id="achievements" class="achievements section">
+        <div class="container fade-in">
+            <h2 class="section-title">Milestones & Achievements</h2>
+            <div class="timeline">
+                
+
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="glass-card timeline-content">
+                        <h3>9.46 CGPA — VIT Bhopal</h3>
+                        <p>Maintaining a strong academic record in Electronics and Communication Engineering while actively building independent technical projects.</p>
+                    </div>
+                </div>
+
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="glass-card timeline-content">
+                        <h3>170+ HDLBits Problems Solved & Open Sourced</h3>
+                        <p>Mastered Verilog concepts and created an open-source community solutions repository (<a href="https://github.com/Mateen-Q/HDLBits-Solutions" target="_blank" style="color: var(--accent);">View Repo</a>) with detailed explanations.</p>
+                    </div>
+                </div>
+
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="glass-card timeline-content">
+                        <h3>SanDisk Hackathon Finalist</h3>
+                        <p>Reached the final round of the SanDisk Hackathon, demonstrating rapid prototyping and problem-solving skills.</p>
+                    </div>
+                </div>
+
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="glass-card timeline-content">
+                        <h3>Top 1% — NPTEL Programming in C</h3>
+                        <p>Recognized as a topper among thousands of participants nationwide for mastering core and advanced C programming concepts.</p>
+                    </div>
+                </div>
+
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="glass-card timeline-content">
+                        <h3>Certifications</h3>
+                        <p>VLSI Design & Verification - Ethnus, Altium PCB Design Certificate, Core Signal Processing Techniques - MATLAB, Google IT Support Professional</p>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Interests Section -->
+    <section id="interests" class="interests section">
+        <div class="container fade-in">
+            <h2 class="section-title">Beyond the Engineering</h2>
+            <div class="interests-grid">
+                
+                <div class="glass-card interest-card">
+                    <div class="interest-icon">🎨</div>
+                    <h3>Poster Design</h3>
+                    <p>I design posters as a creative outlet. It allows me to explore typography, visual hierarchy, composition, and color theory—principles that heavily influence how I design software interfaces today.</p>
+                </div>
+
+                <div class="glass-card interest-card">
+                    <div class="interest-icon">🏎️</div>
+                    <h3>Automotive Engineering</h3>
+                    <p>A lifelong fascination with cars and bikes. I'm deeply interested in vehicle dynamics, modern performance technology, and the complex embedded systems (ECUs) that power today's vehicles.</p>
+                </div>
+
+                <div class="glass-card interest-card">
+                    <div class="interest-icon">⚡</div>
+                    <h3>Productivity & Automation</h3>
+                    <p>I obsess over workflow optimization. If a task is repetitive, I'll script it. My Workspace Automation project was born directly from this desire to streamline digital friction.</p>
+                </div>
+
+                <div class="glass-card interest-card">
+                    <div class="interest-icon">🔍</div>
+                    <h3>Curiosity</h3>
+                    <p>My drive comes from a fundamental need to understand how things work beneath the surface down to the lowest level possible. Curiosity is the engine behind every project I build.</p>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- GitHub Section -->
+    <section id="github" class="github-section section">
+        <div class="container fade-in">
+            <h2 class="section-title">Open Source Activity</h2>
+            <div class="glass-card github-card">
+                <div class="gh-header">
+                    <img src="https://github.com/Mateen-Q.png" alt="Mateen Qureshi GitHub" class="gh-avatar">
+                    <div class="gh-info">
+                        <h3>Mateen-Q</h3>
+                        <a href="https://github.com/Mateen-Q" target="_blank" class="btn btn-outline btn-sm">Follow on GitHub</a>
+                    </div>
+                </div>
+                <!-- Heatmap Placeholder -->
+                <!-- Live GitHub Heatmap -->
+                <div class="gh-heatmap-container">
+                    <p class="heatmap-text">Contributions over the last year</p>
+                    <div class="heatmap-scroll-wrapper">
+                        <!-- Notice the 4F8EF7 in the URL - that applies your custom accent color! -->
+                        <img src="https://ghchart.rshah.org/4F8EF7/Mateen-Q" alt="Mateen Qureshi's GitHub Contribution Heatmap" class="github-heatmap-img">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact section">
+        <div class="container fade-in text-center">
+            <h2 class="contact-title">Let's Build Something Interesting.</h2>
+            <p class="contact-subtitle">Whether it's VLSI ,embedded systems, software development, or a casual chat about automotive tech, my inbox is always open.</p>
+            <div class="contact-buttons">
+                <!-- Update the mailto link with your actual email address -->
+                <a href="mailto:qureshimateen6265@gmail.com" class="btn btn-primary">Say Hello</a>
+                <a href="https://github.com/Mateen-Q" target="_blank" class="btn btn-glass">GitHub</a>
+                <a href="https://www.linkedin.com/in/mateen-q/" target="_blank" class="btn btn-glass">LinkedIn</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container footer-content">
+            <p>Designed & Developed by Mateen Qureshi</p>
+            <p class="footer-tech">Built with HTML • CSS • JavaScript</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

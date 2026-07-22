@@ -396,6 +396,7 @@ p {
 }
 
 .project-image-placeholder {
+    width: 100%; /* Added edge to edge spanning */
     height: 220px;
     background: linear-gradient(135deg, rgba(79,142,247,0.1), rgba(124,183,255,0.05));
     display: flex;
